@@ -1,0 +1,8 @@
+# Liveness cycle model
+AP a b done
+state t0 init a
+state t1 b
+state t2 done
+trans t0 t1
+trans t1 t2
+trans t2 t0

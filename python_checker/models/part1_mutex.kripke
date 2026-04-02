@@ -1,0 +1,13 @@
+# Model from part 1 (mutex-like defective behavior)
+AP p q critical error
+state s0 init p
+state s1 q
+state s2 critical
+state s3 error
+state s4 p q
+trans s0 s1
+trans s1 s2
+trans s2 s3
+trans s3 s3
+trans s2 s4
+trans s4 s4

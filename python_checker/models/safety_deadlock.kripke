@@ -1,0 +1,10 @@
+# Safety/deadlock model
+AP ready busy error
+state u0 init ready
+state u1 busy
+state u2 error
+state u3 ready busy
+trans u0 u1
+trans u1 u2
+trans u2 u2
+trans u3 u3
